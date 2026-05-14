@@ -1,0 +1,54 @@
+Programmiere ein Stack (Stapelspeicher) ohne Zuhilfenahme der eingebauten Array-Methoden.
+
+Lediglich die Verwendung des Index-Operators [] und der new Array(number) Konstruktor sind erlaubt.
+
+
+
+Ziele:
+
+* Das LIFO-Prinzip verstehen und anwenden.
+
+* Wende generische Typen in TypeScript an.
+
+* Die eigene Datenstruktur testen und dokumentieren.
+
+
+
+Aufgabe: Erstelle die Klasse MyStack<T>, die einen Stack (Stapelspeicher) abbildet.
+
+
+
+Methoden:
+
+
+
+push(item: T): void - Das Element oben auf dem Stack ablegen.
+
+pop(): T - Das oberste Element entfernen & zurückgeben.
+
+peek(): T - Das oberste Element zurückgeben ohne es zu entfernen.
+
+size(): number - Die Anzahl der Elemente zurückgeben.
+
+isEmpty(): boolean - Prüfen ob der Stack leer ist.
+
+clear(): void - Entfernt alle Elemente aus dem Stack.
+
+
+
+Wichtig:
+
+
+
+* Intern wird ein Array als Speicher verwendet. Davon darf nur der Indexoperator [] und der
+
+  der new Array(number) Konstruktor verwendet werden. Methoden wie .push() oder .slice() etc.
+
+  dürfen nicht verwendet werden.
+
+* Ungültige Zugriffe sollen eine aussagekräftige Fehlermeldung werfen (throw new Error(...)).
+
+* Verwende generische Typen (<T>) damit die Liste mit beliebigen Datentypen funktioniert.
+
+* Dokumentiere die Methoden mit einer Beschreibung sowie deren Parameter und Rückgabewerte.
+
